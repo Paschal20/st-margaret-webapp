@@ -39,3 +39,14 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# design files (track these in /design folder)
+!design/*.fig
+!design/*.sketch
+!design/*.psd
+!design/*.ai
+!design/*.xd
+!design/*.svg
+!design/*.png
+!design/*.jpg
+!design/*.jpeg
